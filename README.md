@@ -5,6 +5,13 @@
 
 A low or missing reading can be a clue. It does not tell us whether a contribution was absent, whether a measurement couldn't see a relationship, or whether contributions that were present combined to make the outcome dark. The study follows the response of the dark to a deliberate change, rather than defining darkness by subtracting a baseline or by naming the opposite of the bright outcome.
 
+## Findings: what the dark reveals
+
+- **A selective cut exposed the relationship.** With both selected controls high, the target was high in 12 of 128 shots with the circuit intact, 113 of 125 after cutting the selected link, and 5 of 121 after cutting the neighboring link. With only the selected control high, that same cut took the high-target rate from 236/258 to 22/233. The link's effect depended on the other control; cutting it did not simply turn the target down. See [the full comparison](EVIDENCE.md).
+- **The same movement separates two equally dark readings.** In the ideal 777 model, both signatures start at 25% dark. Along the same rotation path, one stays at 25% while the other goes from 25% through 6.70% to 0%. The Z populations stay 50/50 in both. Which directions preserve the dark, and which change it, tells us how the angles combine in each signature.
+- **The dark face describes a relationship that survives motion.** Each signature's perfectly dark face consists of the rotations that leave its relative phase at zero modulo a full turn. Two such faces meet along a line in the three-angle view: move along that line and both signatures stay dark together. The two signed 25% sheets (+60° and −60°) also have identical X and Z readings, but the joint measurement with Y on one wire and X on the other three has opposite signs. See [the face and atlas](FIGURES.md).
+- **The geometry of the returns matches the geometry of the parity readings.** Keeping all eight signatures perfectly dark with a fixed analyzer leaves eight discrete shared returns, including the identity. The other seven are even sets of half-turns. They form the points of a Fano plane, with the same lines as the seven parity masks. See [the construction and proof](MATH.md).
+
 ## The investigation
 
 | Stage | Question | What we found |
