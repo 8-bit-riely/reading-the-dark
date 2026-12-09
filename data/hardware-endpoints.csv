@@ -1,0 +1,17 @@
+high_controls,circuit,target_high,total
+neither,intact,267,2521
+neither,selected_cut,229,2567
+neither,neighbor_cut,210,2578
+neither,combined_cut,161,2534
+selected_only,intact,236,258
+selected_only,selected_cut,22,233
+selected_only,neighbor_cut,228,241
+selected_only,combined_cut,13,233
+other_only,intact,1245,1379
+other_only,selected_cut,1341,1433
+other_only,neighbor_cut,1363,1463
+other_only,combined_cut,1301,1380
+both,intact,12,128
+both,selected_cut,113,125
+both,neighbor_cut,5,121
+both,combined_cut,132,137
